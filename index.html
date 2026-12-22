@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Quinn Carver — software engineer and hardware-minded systems integrator. Selected experience, education and technical interests.">
+<title>Quinn Carver — Software Engineer</title>
+<style>
+:root{color-scheme:light;--paper:#f7f5ef;--ink:#263330;--muted:#62716d;--accent:#245d59;--line:#d7ddd4;--note:#f7e6b5;--note-ink:#3a3425;--note-line:#cdb879;--white:#fffdf8;--shadow:0 14px 40px #302b191c;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;font-size:16px}a{color:var(--accent);text-underline-offset:4px}a:hover{color:#0e3d3b}button{font:inherit}button:focus-visible,a:focus-visible{outline:3px solid #236e6a;outline-offset:4px}button{cursor:pointer}.wrap{max-width:1020px;padding:0 32px;margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font:700 14px/1 Georgia,serif;letter-spacing:.11em;color:var(--accent);text-decoration:none}.nav-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:13px}.nav-links a{text-decoration:none}.print{padding:7px 13px;border:1px solid #b6c5ba;border-radius:6px;background:transparent;color:var(--accent);font-size:13px}.print:hover{background:#e9eee5}
+.hero{padding:60px 0 36px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px;border-bottom:1px solid var(--line)}h1{font:normal clamp(46px,7vw,86px)/.95 Georgia,"Times New Roman",serif;letter-spacing:-.055em;margin:0 0 17px;color:#20342f}.hero h2{font-size:19px;line-height:1.5;font-weight:580;color:var(--accent);margin:0 0 17px}.hero p{max-width:725px;font-size:18px;line-height:1.65;margin:0;color:#394a43}.hero strong{font-weight:700}.hero-contact{display:flex;flex-direction:column;align-items:flex-start;gap:5px;font-size:14px;color:var(--muted);padding-bottom:6px}.hero-contact a{text-decoration:none}.hero-contact a:hover{text-decoration:underline}
+.layout{display:block;padding:32px 0 62px;align-items:start}.resume{min-width:0}.section-top{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:0 0 12px}.section-top h2,.minor h2{font:600 26px/1.2 Georgia,serif;letter-spacing:-.04em;margin:0}.hint{font-size:12px;color:var(--muted)}.experience{border-top:1px solid var(--line);margin-bottom:32px}.role{width:100%;display:grid;grid-template-columns:114px minmax(0,1fr) 16px;gap:15px;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);padding:18px 10px;border-radius:0;transition:background .16s ease}.role:hover,.role[aria-expanded="true"]{background:#e9ede5}.role .period{font-size:12px;line-height:1.35;font-weight:650;color:var(--muted);padding-top:4px;font-variant-numeric:tabular-nums}.role-title{font-size:16px;font-weight:680;display:block;line-height:1.25;color:#233c37;margin-bottom:5px}.role-desc{display:block;color:#45524d;font-size:14px;line-height:1.45}.arrow{font-size:17px;align-self:center;justify-self:end;color:var(--accent)}.role[aria-expanded="true"] .arrow{transform:rotate(-45deg)}
+.minor{margin-top:29px}.minor h2{font-size:24px;margin-bottom:10px}.minor p{margin:0 0 9px;font-size:14px;color:#45524d;line-height:1.55}.tech-list{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px;padding:0;list-style:none}.tech-list li{background:#edf0e9;color:#38574e;border:1px solid #d9e0d6;padding:3px 10px;border-radius:999px;font-size:12px}.education{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);gap:17px;padding-top:13px}.education strong{font-size:14px;color:#263330;display:block}.education span{color:var(--muted);font-size:13px;display:block}
+.entry{border-bottom:1px solid var(--line);position:relative}
+.entry .role{border-bottom:0}
+.entry .role[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.inline-note{background:#f3e6c3;border:1px solid #ddc894;border-radius:7px;margin:0 5px 15px 139px;padding:18px 22px;color:#423a29;animation:unfold .22s ease both}
+.inline-note[hidden]{display:none}
+.inline-note .note-intro{margin:0 0 12px;font-size:14px;line-height:1.5;color:#5b5036}
+.inline-note section{border-top:1px solid #d9c79d;padding-top:12px;margin-top:12px}
+.inline-note h3{font-size:15px;line-height:1.35;color:#42381f;margin:0 0 5px;font-weight:700}
+.inline-note section p{font-size:14px;line-height:1.55;margin:0 0 6px}
+.inline-note ul{padding-left:20px;margin:7px 0 0;font-size:13px;line-height:1.5}
+.inline-note li{padding-bottom:3px}
+.inline-note .lock-status{font-size:11px;color:#776940;margin:12px 0 0}
+.entry.is-held .inline-note{border-color:#a38e5b}
+.entry.is-held .role .arrow{color:#78632c}
+@keyframes unfold{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+.footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:18px 0 26px;display:flex;justify-content:space-between;gap:16px}.footer a{text-decoration:none}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.wrap{padding:0 24px}.inline-note{margin-left:106px}.hero{padding:39px 0 29px}.role{grid-template-columns:92px minmax(0,1fr) 13px;gap:9px;padding-left:5px;padding-right:5px}.hint{display:none}}
+@media(max-width:720px){.wrap{padding:0 19px}nav{padding:17px 0}.nav-links{gap:12px}.hero{grid-template-columns:1fr;gap:15px;padding:36px 0 24px}.hero h1{font-size:clamp(47px,12vw,68px)}.hero h2{font-size:17px}.hero p{font-size:16px}.hero-contact{flex-direction:row;flex-wrap:wrap;gap:8px 15px;padding-bottom:0}.layout{display:block;padding:24px 0 44px}.section-top h2{font-size:24px}.hint{display:inline}.role{grid-template-columns:85px minmax(0,1fr) 12px;padding:16px 5px;gap:8px}.role .period{font-size:11px}.role-desc{font-size:13px}.role-title{font-size:15px}.inline-note{margin-left:0;margin-right:0;padding:14px 16px}.footer{flex-wrap:wrap}.education{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{*{color:#000!important;box-shadow:none!important;background:transparent!important}body{font-size:10pt}.wrap{max-width:none;padding:0}nav,.inline-note,.hint,.arrow,.footer{display:none!important}.hero{display:block;padding:0 0 10pt;border-bottom:1px solid #777}.hero h1{font-size:29pt;margin-bottom:4pt}.hero h2{font-size:12pt;margin-bottom:4pt}.hero p{font-size:10pt;line-height:1.3}.hero-contact{flex-direction:row;gap:12px;font-size:9pt;margin-top:4pt}.layout{display:block;padding:9pt 0}.section-top h2,.minor h2{font-size:14pt}.role{grid-template-columns:95px 1fr;padding:4pt 0;gap:5px;page-break-inside:avoid}.role-title{font-size:10pt;margin-bottom:1pt}.role-desc,.role .period,.minor p,.education strong,.education span{font-size:9pt;line-height:1.3}.minor{margin-top:7pt}.experience{margin-bottom:8pt}.tech-list{margin:5pt 0;gap:3px}.tech-list li{padding:0 4px;font-size:8pt}.education{padding-top:5pt}.role[aria-expanded="true"] .arrow{display:none}a{text-decoration:none}@page{size:letter;margin:.55in}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Portfolio navigation"><a href="#" class="brand">QUINN CARVER</a><div class="nav-links"><a href="#experience">Experience</a><a href="#range">Technical range</a><button class="print" type="button" onclick="window.print()">Print résumé</button></div></nav>
+<header class="hero" id="top">
+<div><h1>Quinn Carver</h1><h2>Software engineer. Hardware-minded systems integrator.</h2><p><strong>I make the pieces work together.</strong> Three decades building software for systems that have to work beyond the IDE: spacecraft, avionics, instrumentation, distributed simulations and embedded hardware.</p></div>
+<div class="hero-contact"><span>Southern Maryland</span><a href="mailto:qcarver@gmail.com">Email</a><a href="https://github.com/qcarver" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/quinn-carver-755623282/" rel="noopener">LinkedIn ↗</a></div>
+</header>
+<main class="layout">
+<div class="resume">
+<div class="section-top" id="experience"><h2>Engineering experience</h2><span class="hint">Pause over a role to expand it; click to keep it open.</span></div>
+<div class="experience">
+<button class="role" data-note="rdi" type="button" aria-expanded="false" ><span class="period">2025–present</span><span><span class="role-title">Relative Dynamics · Flight &amp; ground software</span><span class="role-desc">DSN antenna scheduling, MaxView automation and test analysis; lunar file transfer and mission-analysis software.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="jft" type="button" aria-expanded="false" ><span class="period">2024–2025</span><span><span class="role-title">JFTaylor · NAVAIR systems integration</span><span class="role-desc">Linux/C++ integration, cockpit-to-simulator latency and distributed simulation.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="osam" type="button" aria-expanded="false" ><span class="period">2021–2024</span><span><span class="role-title">SAIC / ASRC · NASA Goddard, OSAM-1</span><span class="role-desc">Executable flight-software validation suites and interfaces between ground and spacecraft.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="ctsi" type="button" aria-expanded="false" ><span class="period">2017–2021</span><span><span class="role-title">CTSi · Applied R&amp;D</span><span class="role-desc">Machine vision, aviation safety, embedded targets and avionics test tooling.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="progeny" type="button" aria-expanded="false" ><span class="period">2011–2017</span><span><span class="role-title">Progeny Systems · Distributed avionics</span><span class="role-desc">Integration of six organizations’ applications into the P-8 application architecture.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+</div>
+<div class="section-top"><h2>Foundations</h2></div>
+<div class="experience">
+<button class="role" data-note="cti" type="button" aria-expanded="false" ><span class="period">2010–2011</span><span><span class="role-title">Chesapeake Technology International</span><span class="role-desc">Flight simulation, Java and XML data transformation.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="chimera" type="button" aria-expanded="false" ><span class="period">2004–2010</span><span><span class="role-title">BMH / Alion; Referentia</span><span class="role-desc">Medical modeling, distributed simulation, protocol integration and teaching.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="leitch" type="button" aria-expanded="false" ><span class="period">2001–2004</span><span><span class="role-title">Leitch (later Harris Communications)</span><span class="role-desc">Product leadership and embedded broadcast-video equipment.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+<button class="role" data-note="techkor" type="button" aria-expanded="false" ><span class="period">1995–2001</span><span><span class="role-title">Techkor Instrumentation · Founder</span><span class="role-desc">Started, developed and sold a programmable instrumentation company.</span></span><span class="arrow" aria-hidden="true">⌄</span></button>
+</div>
+<section class="minor" id="range"><h2>Technical range</h2><p>Languages, platforms and engineering approaches used across professional projects and independent exploration.</p><ul class="tech-list"><li>C / C++</li><li>Java</li><li>Python</li><li>Tcl / Groovy</li><li>Linux / POSIX</li><li>VxWorks</li><li>cFS / F Prime</li><li>CFDP / OSAL</li><li>Embedded interfaces</li><li>XML / XSLT</li><li>CMake / Git</li><li>CI/CD</li></ul><p><strong>Explore.</strong> Independent interests in knowledge-graph tooling, electromechanical prototypes and tactile interface design.</p></section>
+<section class="minor"><h2>Education</h2><div class="education"><div><strong>M.S. Computer Science</strong><span>Florida Institute of Technology · 2017</span></div><div><strong>B.S. Biology</strong><span>Penn State · 1994</span></div></div><p style="margin-top:10px">Additional coursework in electronics and digital logic.</p></section>
+</div>
+
+</main>
+<footer class="footer"><span>Quinn Carver — selected professional experience</span><a href="#top">Back to top ↑</a></footer>
+</div>
+<script>
+const notes = {
+rdi:{title:"Relative Dynamics",date:"2025–present · Flight & ground software",summary:"Ground-system scheduling automation and analysis for solar-weather missions, plus earlier lunar flight software and mission-analysis work.",projects:[
+{title:"KBR / NOAA — DSN antenna scheduling",body:"Since November 2025: automate and analyze antenna scheduling in MaxView. Maintain Groovy station and resource code, Tcl-like .cfg configurations, Python scripts, and resource/group definitions connecting the simulator to Scheduler Online.",items:["Compare release and feature test runs by filtering MaxView logs.","Build Excel views of station transitions by time, station and task type (CMD, TLM, RNG).","Troubleshoot missing station types and failed transitions by cross-checking logs, scripts, configuration and resource data."]},
+{title:"Firefly Aerospace — lunar file delivery",body:"Adapted NASA cFS CFDP and OSAL for a standalone POSIX library and F Prime integration. Demonstrated the standalone solution in a five-month development cycle.",items:["CCSDS File Delivery Protocol (CFDP)","C, CMake, POSIX and static-library integration","SRR, PDR, software development and demonstration"]},
+
+{title:"NASA — GMAT",body:"Investigated memory leaks in the General Mission Analysis Tool and identified a Win32 OpenThreads issue.",items:["Short-term October 2026 assignment","Root-cause investigation and customer collaboration"]}]},
+jft:{title:"JFTaylor",date:"July 2024–June 2025 · NAVAIR",summary:"Systems integration for the Integration Battlespace Simulation and Test environment.",projects:[{title:"Simulation latency",body:"Investigated latency among cockpit controls, computer-network traffic and out-the-window simulation views.",items:["Hardware/software integration","Distributed simulation troubleshooting"]},{title:"Joint Simulation Environment",body:"Developed Linux-based C++ integration software involving configuration, runtime library handling and data structures.",items:["C++, RHEL/SUSE, XML","Shared libraries and configuration-driven integration"]}]},
+osam:{title:"OSAM-1 at NASA Goddard",date:"July 2021–March 2024 · SAIC, then ASRC",summary:"A continuous spacecraft test-engineering assignment across two contractors.",projects:[{title:"Flight software automated function testing",body:"Developed executable suites for validation of ground-facing interfaces of the Hybrid Flight Control Software team.",items:["VxWorks, C/C++, Java, Bash","Spacecraft Test and Observation Language (STOL)","Record Definition Language (RDL)"]},{title:"Subsystem and stakeholder integration",body:"Worked across product owners and hardware/software teams to investigate test findings, report results and drive resolution.",items:["Executive services and file transfer","Sensor and robotic subsystem validation","Test execution and documentation"]}]},
+ctsi:{title:"CTSi",date:"2017–2021 · Applied research and development",summary:"Software and hands-on hardware integration for research, aviation and embedded systems.",projects:[{title:"Automated refueling research (AARS)",body:"Developed C/C++ machine-vision software supporting aircraft-to-aircraft refueling research.",items:["OpenSceneGraph and OpenCV","Position and relative-motion measurement","On-site software/hardware integration"]},{title:"Flight-safety embedded software",body:"Developed and tested embedded software for automated flight safety research.",items:["NXP microcontroller development","CodeWarrior and avionics integration"]},{title:"Trainer aircraft modernization",body:"Developed test applications supporting avionics software platform updates.",items:["VxWorks","GitLab, Redmine, Agile development and code review"]}]},
+progeny:{title:"Progeny Systems",date:"2011–2017 · Software engineering",summary:"Distributed application integration and test engineering for naval aviation.",projects:[{title:"P-8 Application Based Architecture",body:"Integrated applications from six organizations, developed test software and procedures, and supported multiple builds.",items:["Distributed systems and network boot","Ansible, Bamboo, Docker, Kubernetes","Karaf, ActiveMQ and test automation"]},{title:"TOPS",body:"Contributed to planning and early releases of a distributed web-based operational data application.",items:["Java, JPA and GWT","PostgreSQL and spatial data","Red Hat application servers"]}]},
+cti:{title:"Chesapeake Technology International",date:"October 2010–June 2011 · Lead engineer",summary:"Flight-simulator upgrade work involving data and protocol integration.",projects:[{title:"Tactical Environment Controller",body:"Developed export modules for a Java mission-planning application integrating multiple simulation participants.",items:["Java, JAXB, XML, XSD and XSLT","HLA, Microsoft Access and SQL","Six-month development period"]}]},
+chimera:{title:"BMH / Alion; Referentia",date:"2004–2010 · Multiple employers",summary:"Two distinct engineering periods: BMH (later acquired by Alion), followed by Referentia.",projects:[{title:"BMH / Alion — 2004–2008",body:"Built distributed simulation interfaces and medical-modeling software, and taught developer workshops. Co-wrote the TOMM specification and software; presented the system at exhibitions in 2007.",items:["C/C++, Java, HLA/DIS","J2EE, JSP, JSF, JAXB, Tomcat","JSAF, CDMTS, TOMM and Weather Server"]},{title:"Referentia — 2008–2010",body:"Co-proposed, developed and delivered TACOP, a data-filtering application for simulation instructors; developed protocol translation plugins and extended a sensor-planning application.",items:["TACOP, JBus and MissionPAGES","JAXB, HLA and Drools","Co-authored research on training-data filtering"]}]},
+leitch:{title:"Leitch Technology",date:"2001–2004 · Later Harris Communications",summary:"Senior software design engineering and cross-functional product leadership for broadcast-video hardware.",projects:[{title:"Video routing and switching",body:"Developed software for embedded and desktop targets, from product specifications to testing and commercial release.",items:["8051 and Motorola ColdFire","VxWorks/Tornado, desktop applications","Cross-functional project management","Software quality assurance and configuration management"]}]},
+techkor:{title:"Techkor Instrumentation",date:"1995–2001 · Founder & software engineer",summary:"Founded a company developing and manufacturing programmable signal conditioners and data acquisition devices.",projects:[{title:"Instrumentation products",body:"Developed Windows and embedded software for hardware calibration, signal excitation and digitization, and managed software development from concept to commercial product.",items:["Resistive transducers and LVDTs","Piezoelectric and thermocouple instrumentation","Test and measurement hardware"]},{title:"Company development",body:"Managed company growth and software resources; the business was later sold to Advanced Conversion Technology (ACT).",items:["Product engineering","Entrepreneurship","Penn State business incubator"]}]}
+};
+const DWELL_MS=500, LEAVE_MS=180;
+const roles=[...document.querySelectorAll('.role')];
+const entries=[];
+function el(tag,text,cls){const node=document.createElement(tag);if(text)node.textContent=text;if(cls)node.className=cls;return node;}
+for(const role of roles){
+ const key=role.dataset.note,n=notes[key];if(!n)continue;
+ const entry=el('div','','entry');role.before(entry);entry.append(role);
+ const panel=el('div','','inline-note');panel.id='detail-'+key;panel.hidden=true;
+ const intro=el('p',n.date+' — '+n.summary,'note-intro');panel.append(intro);
+ for(const project of n.projects){
+  const group=el('section');group.append(el('h3',project.title),el('p',project.body));
+  if(project.items?.length){const list=el('ul');project.items.forEach(item=>list.append(el('li',item)));group.append(list)}
+  panel.append(group);
+ }
+ const status=el('p','Click the heading to keep this section open.','lock-status');panel.append(status);entry.append(panel);
+ role.setAttribute('aria-controls',panel.id);role.setAttribute('aria-expanded','false');
+ let hold=false,hover=false,focus=false,suppress=false,openTimer=null,closeTimer=null;
+ function clearTimers(){clearTimeout(openTimer);clearTimeout(closeTimer);openTimer=null;closeTimer=null;}
+ function setOpen(open){panel.hidden=!open;role.setAttribute('aria-expanded',String(open));entry.classList.toggle('is-held',hold&&open);status.textContent=hold?'Kept open. Click the heading to collapse.':'Click the heading to keep this section open.';}
+ function scheduleOpen(){clearTimeout(closeTimer);if(suppress||hold||!panel.hidden||openTimer!==null)return;openTimer=setTimeout(()=>{openTimer=null;if(!suppress&&(hover||focus))setOpen(true);},DWELL_MS);}
+ function scheduleClose(){if(hold||hover||focus)return;clearTimers();suppress=false;closeTimer=setTimeout(()=>{closeTimer=null;if(!hold&&!hover&&!focus)setOpen(false)},LEAVE_MS);}
+ entry.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;hover=true;scheduleOpen();});
+ entry.addEventListener('pointerleave',e=>{if(e.pointerType==='touch')return;hover=false;scheduleClose();});
+ entry.addEventListener('focusin',()=>{focus=true;if(!hold)scheduleOpen();});
+ entry.addEventListener('focusout',e=>{if(entry.contains(e.relatedTarget))return;focus=false;scheduleClose();});
+ role.addEventListener('click',()=>{clearTimers();if(hold){hold=false;suppress=true;setOpen(false);}else{hold=true;suppress=false;setOpen(true);}});
+ entries.push({entry,role,close:()=>{clearTimers();hold=false;suppress=true;setOpen(false);}});
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){let any=false;for(const item of entries){if(item.role.getAttribute('aria-expanded')==='true'){item.close();any=true;}}if(any)e.preventDefault();}});
+</script>
+</body>
+</html>
