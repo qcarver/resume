@@ -32,14 +32,44 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:16px;paddi
 @media(max-width:720px){.wrap{padding:0 19px}nav{padding:17px 0}.nav-links{gap:12px}.hero{grid-template-columns:1fr;gap:15px;padding:36px 0 24px}.hero h1{font-size:clamp(47px,12vw,68px)}.hero h2{font-size:17px}.hero p{font-size:16px}.hero-contact{flex-direction:row;flex-wrap:wrap;gap:8px 15px;padding-bottom:0}.layout{display:block;padding:24px 0 44px}.section-top h2{font-size:24px}.hint{display:inline}.role{grid-template-columns:85px minmax(0,1fr) 12px;padding:16px 5px;gap:8px}.role .period{font-size:11px}.role-desc{font-size:13px}.role-title{font-size:15px}.inline-note{margin-left:0;margin-right:0;padding:14px 16px}.footer{flex-wrap:wrap}.education{gap:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{*{color:#000!important;box-shadow:none!important;background:transparent!important}body{font-size:10pt}.wrap{max-width:none;padding:0}nav,.inline-note,.hint,.arrow,.footer{display:none!important}.hero{display:block;padding:0 0 10pt;border-bottom:1px solid #777}.hero h1{font-size:29pt;margin-bottom:4pt}.hero h2{font-size:12pt;margin-bottom:4pt}.hero p{font-size:10pt;line-height:1.3}.hero-contact{flex-direction:row;gap:12px;font-size:9pt;margin-top:4pt}.layout{display:block;padding:9pt 0}.section-top h2,.minor h2{font-size:14pt}.role{grid-template-columns:95px 1fr;padding:4pt 0;gap:5px;page-break-inside:avoid}.role-title{font-size:10pt;margin-bottom:1pt}.role-desc,.role .period,.minor p,.education strong,.education span{font-size:9pt;line-height:1.3}.minor{margin-top:7pt}.experience{margin-bottom:8pt}.tech-list{margin:5pt 0;gap:3px}.tech-list li{padding:0 4px;font-size:8pt}.education{padding-top:5pt}.role[aria-expanded="true"] .arrow{display:none}a{text-decoration:none}@page{size:letter;margin:.55in}}
+
+/* Compact QR masthead; the contact links share the main text column. */
+.hero{align-items:start;padding:30px 0 22px;gap:24px;grid-template-columns:minmax(0,1fr) auto}
+.hero h1{margin-bottom:10px}
+.hero h2{margin-bottom:8px}
+.hero p{font-size:17px;line-height:1.5}
+.hero-side{justify-self:end;align-self:start}
+.resume-qr{display:block;text-decoration:none}
+.resume-qr img{display:block;width:184.5px;height:184.5px;background:#fff;image-rendering:pixelated}
+.hero-main .hero-contact{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:12px;padding:0;font-size:13px}
+@media(max-width:720px){
+ .hero{padding:24px 0 18px;gap:8px 12px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ .hero-main{display:contents}
+ .hero h1{grid-column:1;grid-row:1;align-self:center;margin:0;font-size:clamp(41px,9vw,63px)}
+ .hero-side{grid-column:2;grid-row:1;align-self:center}
+ .resume-qr img{width:123px;height:123px}
+ .hero h2,.hero p,.hero-main .hero-contact{grid-column:1/-1;margin:0}
+ .hero h2{font-size:17px}
+ .hero p{font-size:16px}
+ .hero-main .hero-contact{margin-top:3px}
+}
+@media print{
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10pt;padding:0 0 10pt}
+ .hero-main{display:block}
+ .hero h1{font-size:29pt;margin-bottom:4pt}
+ .hero h2{font-size:12pt;margin-bottom:4pt}
+ .hero p{font-size:10pt;line-height:1.3}
+ .hero-main .hero-contact{margin-top:5pt;font-size:9pt;gap:8pt}
+ .resume-qr img{width:82pt;height:82pt}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav aria-label="Portfolio navigation"><a href="#" class="brand">QUINN CARVER</a><div class="nav-links"><a href="#experience">Experience</a><a href="#range">Technical range</a><button class="print" type="button" onclick="window.print()">Print résumé</button></div></nav>
 <header class="hero" id="top">
-<div><h1>Quinn Carver</h1><h2>Software engineer. Hardware-minded systems integrator.</h2><p><strong>I make the pieces work together.</strong> Three decades building software for systems that have to work beyond the IDE: spacecraft, avionics, instrumentation, distributed simulations and embedded hardware.</p></div>
-<div class="hero-contact"><span>Southern Maryland</span><a href="mailto:qcarver@gmail.com">Email</a><a href="https://github.com/qcarver" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/quinn-carver-755623282/" rel="noopener">LinkedIn ↗</a></div>
+<div class="hero-main"><h1>Quinn Carver</h1><h2>Software engineer. Hardware-minded systems integrator.</h2><p><strong>I make the pieces work together.</strong> Three decades building software for systems that have to work beyond the IDE: spacecraft, avionics, instrumentation, distributed simulations and embedded hardware.</p><div class="hero-contact"><span>Southern Maryland</span><a href="mailto:qcarver@gmail.com">Email</a><a href="https://github.com/qcarver" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/quinn-carver-755623282/" rel="noopener">LinkedIn ↗</a></div></div>
+<div class="hero-side"><a class="resume-qr" href="https://qcarver.github.io/resume/" aria-label="Open or scan Quinn Carver’s online résumé"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAewAAAHsAQAAAAA4UaPNAAADA0lEQVR4nO2dWW7DMAxEh0X/5Rvk/sfqDaQTTD9IbY77kWYVPEKQeNGDLEClRySlGnFHKV/30IBw4cKFCxcuXLhw4cLvKiTJQdQnxgdAIjMAMIMZcbFWI8m8dN+FnxP/jt+U/dcAFGMxAihW7xKJtqv2gNaFC38nbma21ZNEM7OLvwRoZm38T9U+5uGFC78Hdz3TlUyxSdU8uXXhwp+Mf/95pxiLIWVzVfOU1oULfz3ex3wz5VatuiWiGAEWY704W/yl+y783HgxL35mW2gbu9C2+r3tq33KwwsXfkMJO7/T6ywW3htXOMW8zpWsX7rvws+Jh38+XPTVM0/y8DhOIf+88PXxYhF++rHRY8MMVzL8sRaWGmJYn/HwwoXfUq7tvBt2kjHIh08EZBslOy98PbzmHqQY9sw9G8GPx5o9G0FjXviq+GTnu3rJ/W670v4EGqIxL3xBfLDzOU7jhisZDt8ZTfloDit8WbyplL1JB47EPPuBxrzwNfHwz1tNlaQfJ1rKnmOJ0hPMUDaWMRNh6b4LPyc+2fkm19G0fZMxw7tAel74yvg85gfR3qRO1MkYZLxiUsLXxae8ypZCaSlbyr5yxI8j38yv9CSEpfsu/Jx41/PwjJqytXuRYFlzb8aaFgumlu678HPig7bJ02qRruox5+EA0jbCV8YnO49ElG1Mnmw+mqZzOEigdz+8cOH/KX26moZdDlqUKk15OP2NIL+N8FXx/RwWqNa+rpACMPnnw4GfH9G6cOGvx6fcgzEUizFzvr4CACgOK3xxfEgYq6UP+3SQYByY5rDCV8UP9jG73ruM4yqqNKRWaswLXxdvsdd6Gt/FkGjb4KUsBl8k/sDWhQt/Hd7nsG1rPmueyRpv9Y1uYiabMnrcaum+Cz8n/veeTvNWTh6iJWBu+R/TunDhn4LbpWqbKmN8fxvb0NT+81oXLvyZ+ME+ZpFyUzZU57xvYsbqtH9c68KFvx4/9ttMS6Iyekw2KQ4rfHV8Z7dvLPofasKFCxcuXLhw4cKFvxP/BX9myvRsY7JQAAAAAElFTkSuQmCC" width="185" height="185" alt="QR code for https://qcarver.github.io/resume/"></a></div>
 </header>
 <main class="layout">
 <div class="resume">
